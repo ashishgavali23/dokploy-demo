@@ -1,2 +1,2 @@
 FROM nginx:alpine
-COPY index.html /usr/share/nginx/html/
+COPY wrong.html /usr/share/nginx/html/
